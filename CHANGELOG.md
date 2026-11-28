@@ -14,6 +14,7 @@
 
 - [#475](https://github.com/bbatsov/solarized-emacs/pull/475): Theme about 80 more built-in faces whose defaults hardcode colors from outside the palette: the Customize state tags, `proced`, `package`, `rcirc`, `todo-mode`, `icomplete`, the Emacs 31 `elisp-*` faces and more.
 - [#476](https://github.com/bbatsov/solarized-emacs/pull/476): Theme the remaining built-in faces that hardcode a color, among them the EWW form fields, `re-builder`, `sieve` and the cited text of `message-mode`, and have the test suite fail when a new Emacs brings in more of them.
+- [#477](https://github.com/bbatsov/solarized-emacs/pull/477): Theme the faces of helm, lsp-mode, magit, corfu, vertico, company, flycheck and markdown-mode that still showed a color of their own, such as `helm-ff-dotted-directory`, the `lsp-dired-path-*` diagnostics and `vertico-quick1`.
 - Add the `solarized-everforest-dark` and `solarized-everforest-light`, `solarized-flexoki-dark` and `solarized-flexoki-light`, and `solarized-kanagawa-wave`, `solarized-kanagawa-dragon` and `solarized-kanagawa-lotus` variants.
 - Add the `solarized-nightfox`, `solarized-dayfox`, `solarized-dawnfox`, `solarized-duskfox`, `solarized-nordfox`, `solarized-terafox` and `solarized-carbonfox` variants.
 - Add the `solarized-carbon-dark` and `solarized-carbon-light` variants.
