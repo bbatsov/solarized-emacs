@@ -101,6 +101,7 @@
      `(nobreak-space ((,class (:foreground ,violet :underline t))))
      `(textsec-suspicious ((,class (:foreground ,red :background ,red-1bg))))
      `(emoji-with-derivations ((,class (:background ,base02))))
+     `(scroll-bar ((,class (:foreground ,base01 :background ,base02))))
 
 
 
@@ -125,6 +126,7 @@
      `(bookmark-face ((,class (:foreground ,yellow :weight bold))))
 ;;;;; calendar
      `(holiday ((,class (:background ,base02 :foreground ,yellow))))
+     `(diary-button ((,class (:foreground ,blue :underline t))))
 ;;;;; compilation
      `(compilation-column-face ((,class (:foreground ,cyan :underline nil))))
      `(compilation-column-number ((,class (:inherit font-lock-doc-face :foreground ,cyan
@@ -326,6 +328,16 @@
 ;;;;; eww
      `(eww-form-file ((,class (:foreground ,base0 :background ,base02
                                :box (:line-width -1 :color ,base01)))))
+     `(eww-form-checkbox ((,class (:foreground ,blue :weight bold))))
+     `(eww-form-select ((,class (:foreground ,base0 :background ,base02
+                                             :box (:line-width -1 :color ,s-line)))))
+     `(eww-form-submit ((,class (:foreground ,base0 :background ,base02
+                                             :box (:line-width -1 :color ,base01)))))
+     `(eww-form-text ((,class (:foreground ,base0 :background ,base02
+                                           :box (:line-width -1 :color ,s-line)))))
+     `(eww-form-textarea ((,class (:foreground ,base0 :background ,base02))))
+     `(eww-invalid-certificate ((,class (:foreground ,red :weight bold))))
+     `(eww-valid-certificate ((,class (:foreground ,green :weight bold))))
 ;;;;; proced
      `(proced-cpu ((,class (:foreground ,magenta :weight bold))))
      `(proced-emacs-pid ((,class (:foreground ,magenta))))
@@ -395,6 +407,19 @@
 ;;;;; log-view
      `(log-view-file ((,class (:foreground ,blue :weight bold :extend t))))
      `(log-view-message ((,class (:foreground ,magenta :weight bold :extend t))))
+;;;;; re-builder
+     `(reb-match-0 ((,class (:foreground ,base03 :background ,blue))))
+     `(reb-match-1 ((,class (:foreground ,base03 :background ,cyan))))
+     `(reb-match-2 ((,class (:foreground ,base03 :background ,magenta))))
+     `(reb-match-3 ((,class (:foreground ,base03 :background ,orange))))
+;;;;; shr
+     `(shr-mark ((,class (:foreground ,base03 :background ,yellow))))
+     `(shr-selected-link ((,class (:foreground ,orange :underline t))))
+;;;;; sieve
+     `(sieve-action-commands ((,class (:foreground ,blue))))
+     `(sieve-control-commands ((,class (:foreground ,magenta))))
+     `(sieve-tagged-arguments ((,class (:foreground ,orange))))
+     `(sieve-test-commands ((,class (:foreground ,cyan))))
 ;;;; Third-party
 ;;;;; ace-jump-mode
      `(ace-jump-face-background
@@ -910,6 +935,11 @@
      `(erc-prompt-face ((,class (:foreground ,orange :background ,base03 :weight bold))))
      `(erc-timestamp-face ((,class (:foreground ,green))))
      `(erc-underline-face ((t (:underline t))))
+     `(erc-fill-wrap-merge-indicator-face ((,class (:foreground ,base01))))
+     `(erc-header-line ((,class (:foreground ,base0 :background ,base02))))
+     `(erc-inverse-face ((,class (:foreground ,base03 :background ,base0))))
+     `(erc-keep-place-indicator-arrow ((,class (:foreground ,green))))
+     `(erc-keep-place-indicator-line ((,class (:underline (:style wave :color ,green)))))
 ;;;;; eros
      `(eros-result-overlay-face ((t (:background unspecified))))
 ;;;;; eshell
@@ -924,6 +954,7 @@
      `(eshell-ls-product ((,class (:inherit font-lock-doc-face))))
      `(eshell-ls-special ((,class (:foreground ,yellow :weight bold))))
      `(eshell-ls-symlink ((,class (:foreground ,cyan :weight bold))))
+     `(eshell-ls-readonly ((,class (:foreground ,base01))))
 ;;;;; evil-search-highlight-persist
      `(evil-search-highlight-persist-highlight-face ((,light-class (:background ,green-lc))
                                                      (,dark-class (:background ,violet-lc))))
@@ -1708,7 +1739,6 @@
      `(markdown-url-face ((,class (:foreground ,base01))))
      `(markdown-highlighting-face ((,class (:background ,base02 :foreground ,yellow))))
 ;;;;; message-mode
-     `(message-cited-text ((,class (:foreground ,base01))))
      `(message-header-name ((,class (:foreground ,base01))))
      `(message-header-other ((,class (:foreground ,base0 :weight normal))))
      `(message-header-to ((,class (:foreground ,base0 :weight normal))))
@@ -1718,6 +1748,10 @@
      `(message-header-xheader ((,class (:foreground ,cyan))))
      `(message-mml ((,class (:foreground ,yellow :weight bold))))
      `(message-separator ((,class (:foreground ,base01 :slant italic))))
+     `(message-cited-text-1 ((,class (:foreground ,base01))))
+     `(message-cited-text-2 ((,class (:foreground ,green))))
+     `(message-cited-text-3 ((,class (:foreground ,cyan))))
+     `(message-cited-text-4 ((,class (:foreground ,base01))))
 ;;;;; mew
      `(mew-face-header-subject ((,class (:foreground ,orange))))
      `(mew-face-header-from ((,class (:foreground ,yellow))))
@@ -2113,6 +2147,7 @@
      `(show-paren-mismatch
        ((,class (:foreground ,base02 :background ,red
                              :weight ,s-maybe-bold))))
+     `(blink-matching-paren-offscreen ((,class (:inherit show-paren-match))))
 ;;;;; skewer-mode
      `(skewer-error-face ((,class (:foreground ,orange :underline nil))))
      `(skewer-repl-log-face ((,class (:foreground ,violet))))
@@ -2365,6 +2400,12 @@
        ((t (:underline nil :background ,(solarized-color-blend red-l s-base3 0.2)))))
      `(transient-separator           ((t (:extend t
                                                   :background ,s-line))))
+     `(transient-amaranth ((,class (:foreground ,red))))
+     `(transient-blue ((,class (:foreground ,blue))))
+     `(transient-pink ((,class (:foreground ,magenta))))
+     `(transient-purple ((,class (:foreground ,magenta))))
+     `(transient-red ((,class (:foreground ,red))))
+     `(transient-teal ((,class (:foreground ,cyan))))
 ;;;;; treemacs
      `(treemacs-fringe-indicator-face ((,class (:foreground ,base01))))
      `(treemacs-marked-file-face ((,class (:background ,base02 :foreground ,yellow :weight bold))))
@@ -2568,6 +2609,7 @@
      `(whitespace-space-after-tab ((,class (:background unspecified :foreground ,orange
                                                         :inverse-video t :weight bold))))
      `(whitespace-missing-newline-at-eof ((,class (:foreground ,base03 :background ,yellow))))
+     `(whitespace-big-indent ((,class (:foreground ,orange :background ,base02))))
 ;;;;; window-divider-mode
      `(window-divider ((,class (:foreground ,s-mode-line-bg))))
      `(window-divider-first-pixel ((,class (:foreground ,s-mode-line-bg))))
